@@ -284,7 +284,7 @@ export const keywordPages: KeywordPage[] = [
     "keyword": "sephiria upgrade tree",
     "slug": "sephiria-upgrade-tree",
     "category": "weapons",
-    "updatedAt": "2026-10-21",
+    "updatedAt": "2026-12-06",
     "title": "Sephiria Upgrade Tree: 6 Branches & 200+ Upgrades",
     "description": "Sephiria upgrade tree facts: six branches and 200+ upgrades are described; a complete node-by-node map remains unconfirmed in current sources.",
     "answer": "Sephiria has six weapon branches - Sword and Shield, Dagger, Greatsword, Crossbow, Blade, and Staff - with more than 200 upgrades in total and over 50 per weapon. A complete node-by-node map is not published officially, but patch notes document many individual named upgrades, collected on this page by branch.",
@@ -382,6 +382,36 @@ export const keywordPages: KeywordPage[] = [
       { "question": "How many runs should I test a build?", "answer": "Three runs with the same goal is a reasonable minimum. Fewer runs can suggest a lead but do not establish reliability." },
       { "question": "Should my co-op build differ from my solo build?", "answer": "Usually, yes. In co-op, the party can split ranges and roles, and teammates can trade items and revive fallen companions according to the developer's 1.0 announcement. Plan the party first, then the individual builds." },
       { "question": "When should I re-check a build decision?", "answer": "After a patch, after a goal change, after switching between solo and co-op, or after three consecutive runs end the same new way." }
+    ]
+  },
+  {
+    "keyword": "sephiria greatsword upgrades",
+    "slug": "sephiria-greatsword-upgrades",
+    "category": "weapons",
+    "updatedAt": "2026-12-06",
+    "title": "Sephiria Greatsword Upgrades: Anvil Paths & Build Planner",
+    "description": "Explore Sephiria Greatsword upgrades across Tier I–III Anvil paths: documented patch-note weapons (Bloodletting Gearblade, Black Iron Halberd) plus interactive route planner.",
+    "answer": "Sephiria's Greatsword branch evolves twice per run at weapon Anvils (Tier I -> Tier II -> Tier III), splitting across Whirlwind, Reassemble/Bloodletting, Wound, Cold, Lightning, and Laser routes. Official Steam patch notes explicitly document Bloodletting Gearblade (1.0.31), Black Iron Halberd (0.7.32), Minimalism, and The Second (0.9.6).",
+    "aliases": ["sephiria greatsword build", "sephiria steel greatsword", "sephiria weapon upgrades", "sephiria bloodletting gearblade"],
+    "faqs": [
+      { "question": "How many times can you upgrade a Greatsword at the Anvil in Sephiria?", "answer": "In-run weapon progression evolves a base Tier I weapon up to two times at Anvils (Tier I -> Tier II -> Tier III), separate from permanent village Destiny Tree unlocks." },
+      { "question": "What does Bloodletting Gearblade do in Sephiria?", "answer": "Per TEAM HORAY's official update 1.0.31 patch notes (September 2026), Bloodletting Gearblade is a Greatsword upgrade that replaces the Special Attack 'Reassemble' with 'Bloodletting.'" },
+      { "question": "Which Sephiria Greatsword upgrade path is best for beginners?", "answer": "No single path is officially ranked first; choose Frostbound (Cold) or fast-charging Whirlwind routes when survival and crowd control end your runs, or Reassemble/Wound routes for boss reach." }
+    ]
+  },
+  {
+    "keyword": "sephiria crossbow builds",
+    "slug": "sephiria-crossbow-builds",
+    "category": "builds",
+    "updatedAt": "2026-12-06",
+    "title": "Sephiria Crossbow Builds & Upgrades: Ranged Anvil Planner",
+    "description": "Plan Sephiria Crossbow builds and Tier I–III Anvil upgrades: reload tempo, piercing Special Attack bolts, proximity mines, elemental marks, and 4-player co-op setups.",
+    "answer": "The Crossbow is Sephiria's dedicated ranged branch (added in 0.7.35, expanded with Tier 2/3 evolutions in 0.10.0 and Special Attack/debuff paths in 0.10.15). Reliable Crossbow builds commit early to one Anvil axis: Reload tempo, Special Attack (Power Arrow), Scattershot/Mines, Lightning marks, or Frost kiting.",
+    "aliases": ["sephiria crossbow upgrade", "sephiria crossbow upgrades", "sephiria colossal crossbow", "sephiria ranged build"],
+    "faqs": [
+      { "question": "When were Tier 2 and Tier 3 Crossbow upgrades added to Sephiria?", "answer": "Official Steam patch notes document the Crossbow branch arriving in update 0.7.35 (May 2025), Tier 2 and Tier 3 crossbow weapons in 0.10.0 (December 2025), and debuff plus Special Attack upgrades in 0.10.15 (February 2026)." },
+      { "question": "How do you manage Crossbow reload downtime in Sephiria?", "answer": "Commit either to the Reload Device Anvil branch for faster magazine cycling, or weave Special Attack shots and Dash proximity mines during reposition windows." },
+      { "question": "Is Crossbow good for 4-player co-op in Sephiria?", "answer": "Yes. With up to 4-player online co-op and item trading confirmed in 1.0, a melee teammate can hold boss aggro while the Crossbow player sustains ranged DPS and receives traded ranged/reload artifacts." }
     ]
   }
 ]

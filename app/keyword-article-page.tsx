@@ -17,9 +17,11 @@ const priorityRelatedSlugs: Record<string, string[]> = {
   'sephiria-roadmap': ['sephiria-switch', 'sephiria-1-0', 'sephiria-discord'],
   'aiba-sephiria': ['sephiria-all-characters', 'sephiria-wiki', 'sephiria-guide'],
   'sephiria-artifact': ['sephiria-grimoire', 'sephiria-builds', 'sephiria-upgrade-tree'],
-  'sephiria-upgrade-tree': ['sephiria-build-decision-guide', 'sephiria-weapons', 'sephiria-grimoire', 'sephiria-artifact'],
+  'sephiria-upgrade-tree': ['sephiria-greatsword-upgrades', 'sephiria-crossbow-builds', 'sephiria-build-decision-guide', 'sephiria-best-weapon', 'sephiria-grimoire'],
+  'sephiria-greatsword-upgrades': ['sephiria-upgrade-tree', 'sephiria-crossbow-builds', 'sephiria-best-weapon', 'sephiria-builds'],
+  'sephiria-crossbow-builds': ['sephiria-upgrade-tree', 'sephiria-greatsword-upgrades', 'sephiria-builds', 'sephiria-build-decision-guide'],
   'sephiria-grimoire': ['sephiria-build-decision-guide', 'sephiria-upgrade-tree', 'sephiria-builds', 'sephiria-artifact'],
-  'sephiria-build-decision-guide': ['sephiria-builds', 'sephiria-grimoire', 'sephiria-upgrade-tree'],
+  'sephiria-build-decision-guide': ['sephiria-builds', 'sephiria-greatsword-upgrades', 'sephiria-crossbow-builds', 'sephiria-upgrade-tree'],
 }
 export async function KeywordArticlePage({ locale, page }: { locale: Locale; page: KeywordPage }) {
   const copy = getCopy(locale)

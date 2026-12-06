@@ -33,6 +33,8 @@ const englishLoaders: Record<string, () => Promise<{ default: MdxComponent }>> =
   'sephiria-all-characters': () => import('@/content/en/keywords/sephiria-all-characters.mdx'),
   'sephiria-discord': () => import('@/content/en/keywords/sephiria-discord.mdx'),
   'sephiria-build-decision-guide': () => import('@/content/en/keywords/sephiria-build-decision-guide.mdx'),
+  'sephiria-greatsword-upgrades': () => import('@/content/en/keywords/sephiria-greatsword-upgrades.mdx'),
+  'sephiria-crossbow-builds': () => import('@/content/en/keywords/sephiria-crossbow-builds.mdx'),
 }
 
 export async function getKeywordMdx(slug: string, _locale: Locale) {
