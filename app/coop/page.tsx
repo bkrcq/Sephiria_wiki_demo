@@ -1,10 +1,10 @@
-﻿import type { Metadata } from 'next'
+import type { Metadata } from 'next'
 import { ArticleJsonLd } from '@/app/seo-json-ld'
 import { TopicGuidePage } from '@/app/topic-guide-page'
 
 export const metadata: Metadata = {
   title: 'Sephiria Co-op: How to Play With Friends Online (Up to 4 Players)',
-  description: 'Sephiria online co-op supports up to 4 players. See the confirmed scope, how to split party roles, and which details are still unconfirmed.',
+  description: 'Sephiria online co-op supports up to 4 players. Plan party roles and record three runs with a shared goal. Check confirmed features before inviting friends.',
   alternates: { canonical: '/coop', languages: { en: '/coop', 'x-default': '/coop' } },
   openGraph: { type: 'article', title: 'Sephiria Co-op: How to Play With Friends (Up to 4 Players)', description: 'Confirmed online co-op scope plus a party-role checklist.' },
 }
